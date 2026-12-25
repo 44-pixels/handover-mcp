@@ -1,5 +1,7 @@
 # Handover MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-44-pixels-handover-mcp-5d212e68/badge.svg)](https://www.tensorblock.co/mcp/servers/github-44-pixels-handover-mcp-5d212e68)
+
 Move active work between Claude Code, Codex, Cursor, Gemini CLI, people, and
 service agents without losing decisions, files, history, or authorship.
 
